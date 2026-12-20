@@ -2,7 +2,7 @@
 
 [Browse the 96 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
 Each line is one JSON object keyed by the ESPN scorecard number. The data
-cover the original 1,272 missing tosses in Fairly Random plus 62 comparison
+cover the 1,272 missing tosses in an earlier Fairly Random extract plus 62 comparison
 matches whose tosses were already recorded.
 
 ## Read one record
@@ -41,14 +41,18 @@ our review, not the date a search engine crawled a page.
   one is a World Twenty20 warm-up. The two 1990 Ireland cards list the
   sides in reverse order. Both orders are in the receipts. We compare
   the victory margin without requiring identical balls-remaining text.
-- We hold 28 leads. The 1970 report lacks an explicit choice. The 23
+- We hold 28 leads. For the first 1970 match at Lord's,
+  [ESPN](https://i.imgci.com/db/ARCHIVE/1970S/1970/R-O-W_IN_ENG/R-O-W_ENG_17-22JUN1970.html)
+  names England XI. [Wisden](https://wisdenblog.wordpress.com/2019/02/07/the-odd-couple/)
+  says Gary Sobers won and sent England in. Both accounts put England
+  first at bat, so innings order cannot resolve the conflict. The 23
   youth reports and two 2009 warm-ups name the first batting side as the
   toss winner on PCB cards. We require corroboration given the suspected
   default. NZC confirms the Netherlands game (406781), but marks 406869
   unknown. PCB 21770 reports a choice to field, which the batting-first
   default cannot produce. The two 1998 Denmark reports are secondary
   summaries without a verified toss on the linked cards. Another 1,148
-  original omissions still have no usable candidate.
+  missing tosses still have no usable candidate.
 
 ## Search coverage
 
@@ -60,13 +64,15 @@ readable cards agree on winner and choice. Seven cards were unavailable.
 Run `python3 check_youth.py ../fairly_random` against the pinned snapshot.
 The 17 comparison games are in this audit file only.
 
-We located 162 leads in the [Lord's fixture index](https://cricketarchive.com/Archive/Grounds/11/596_f.html)
-by date for 1824–1900. All 21 readable toss fields were unknown. The
-index calls Kent XI and Middlesex XI simply Kent and Middlesex in two
-matches. Five additional modern cards also explicitly lack a winner.
-These checks are attached to the corresponding records. The final
-county, Shield, youth and European fixture searches added no further
-verified assignments. Access and indexing limit the search.
+The [Lord's fixture index](https://cricketarchive.com/Archive/Grounds/11/596_f.html)
+yielded [169 date matches](sources/lords_leads.json) for 1824–1900.
+Team names sometimes differ, so these are leads. All 22 readable cards
+explicitly mark the toss unknown. The other 147 were inaccessible.
+
+The [28 follow-up checks](sources/held_checks.json) yielded no confirmation.
+Of 23 youth cards, 15 have blank toss fields and eight explicitly say
+unknown. Both Denmark cards are blank. The two warm-up sources give a
+schedule or a result without a toss. The 1970 accounts conflict.
 
 ## Rebuild
 
@@ -83,16 +89,15 @@ available. It reads a fixed pre-recovery commit and uses URL stems to
 avoid a duplicated numeric ID. Historical dates are retained verbatim as
 `date_raw`. The paper handles date corrections separately.
 
-## Outstanding Shield searches
+## Sheffield Shield follow-up
 
-[Unverified scorecard links](sources/shield_leads.json) pair 85 missing
-fixtures with public index entries. The index date for 357355 is November
-6, 1981, one day earlier than ESPN. The other 84 dates and all team pairs
-agree. The scorecards were inaccessible during this review. These links
-supply no assignments and the build does not read them. Check each linked
-card for the fixture, explicit toss and decision before adding evidence.
+[All 85 leads](sources/shield_leads.json) link to both the CricketArchive
+index targets and archived ESPN scorecards. We could not access the
+CricketArchive cards. All ESPN cards match on teams and result, but
+each has a blank toss field. For 357355 the index gives November 6, 1981,
+one day earlier than ESPN. The other 84 dates agree.
 
-## Prepare Fairly Random inputs
+## Optional exports
 
 Run these optional tools from this directory with Python 3.11 or later,
 R and jsonlite. Keep the paper in `../fairly_random`. The evidence refresh
@@ -101,7 +106,7 @@ Use an existing output directory. These commands replace files there.
 For a comparison run, point `out` at an empty directory first.
 
 ```sh
-out=../fairly_random/data/raw
+out=$(mktemp -d)
 Rscript --vanilla import_tosses.R "$out"
 Rscript --vanilla source_evidence.R "$out"
 python3 county_tosses.py /path/to/cch_json.zip "$out"
@@ -111,8 +116,8 @@ The first command converts [the ledger](data/records.jsonl) to
 `toss_records.rds`, including each receipt. The second creates
 `date_evidence.csv` and `toss_evidence.csv`. The third extracts
 `county_tosses.csv` from [Cricsheet](https://cricsheet.org/downloads/cch_json.zip),
-including the uncontested flag. The paper keeps those files frozen.
-Its normal build requires no sibling checkout.
+including the uncontested flag. Fairly Random builds from its own files
+and does not import the ledger or any follow-up findings.
 
 ## Compare scorecards
 
@@ -124,4 +129,4 @@ These read-only checks run separately from the refresh and from `make check`.
   against [Cricsheet ODIs](https://cricsheet.org/downloads/odis_json.zip).
 - After `make -C ../fairly_random analysis`, run
   `python3 validate_cricsheet.py /path/to/all_json.zip` to check the
-  retained games and original omissions against [all matches](https://cricsheet.org/downloads/all_json.zip).
+  retained games and missing tosses against [all matches](https://cricsheet.org/downloads/all_json.zip).

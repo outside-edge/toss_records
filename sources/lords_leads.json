@@ -1,0 +1,2030 @@
+[
+  {
+    "id": 539325,
+    "date": "1824-07-05",
+    "fixture": "f357",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Godalming"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/413.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539327,
+    "date": "1824-07-26",
+    "fixture": "f359",
+    "teams": [
+      "England",
+      "The Bs"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/415.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539378,
+    "date": "1824-08-02",
+    "fixture": "f360",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/416.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539391,
+    "date": "1825-06-16",
+    "fixture": "f365",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Godalming"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/421.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539394,
+    "date": "1825-07-04",
+    "fixture": "f369",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/425.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539395,
+    "date": "1825-07-11",
+    "fixture": "f370",
+    "teams": [
+      "England",
+      "The Bs"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/426.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539500,
+    "date": "1826-06-26",
+    "fixture": "f375",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Middlesex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/431.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539601,
+    "date": "1827-06-04",
+    "fixture": "f384",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/440.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539603,
+    "date": "1827-06-18",
+    "fixture": "f385",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/441.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539607,
+    "date": "1827-06-25",
+    "fixture": "f386",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/442.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539610,
+    "date": "1827-07-02",
+    "fixture": "f387",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/443.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539612,
+    "date": "1827-07-09",
+    "fixture": "f388",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/444.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539633,
+    "date": "1828-06-16",
+    "fixture": "f395",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/451.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539634,
+    "date": "1828-06-23",
+    "fixture": "f396",
+    "teams": [
+      "England",
+      "The Bs"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/452.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539635,
+    "date": "1828-07-07",
+    "fixture": "f397",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/453.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539638,
+    "date": "1828-07-14",
+    "fixture": "f398",
+    "teams": [
+      "Left-Handed",
+      "Right-Handed"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/454.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539641,
+    "date": "1828-08-04",
+    "fixture": "f400",
+    "teams": [
+      "England",
+      "Hampshire"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/456.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539711,
+    "date": "1829-06-01",
+    "fixture": "f409",
+    "teams": [
+      "Married",
+      "Single"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/465.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539712,
+    "date": "1829-06-22",
+    "fixture": "f411",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/467.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539717,
+    "date": "1829-07-06",
+    "fixture": "f413",
+    "teams": [
+      "England",
+      "Surrey"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/469.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539727,
+    "date": "1829-07-13",
+    "fixture": "f414",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/470.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539750,
+    "date": "1830-05-17",
+    "fixture": "f421",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Middlesex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/477.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539758,
+    "date": "1830-05-24",
+    "fixture": "f422",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Middlesex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/478.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539760,
+    "date": "1830-06-14",
+    "fixture": "f423",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/479.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539765,
+    "date": "1830-06-21",
+    "fixture": "f424",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Suffolk"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/480.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539766,
+    "date": "1830-07-12",
+    "fixture": "f426",
+    "teams": [
+      "Six Gentlemen with Five Players",
+      "Seven Gentlemen with Four Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/482.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539768,
+    "date": "1830-07-26",
+    "fixture": "f428",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/484.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539834,
+    "date": "1831-06-13",
+    "fixture": "f432",
+    "teams": [
+      "England",
+      "The Bs"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/488.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539836,
+    "date": "1831-06-20",
+    "fixture": "f433",
+    "teams": [
+      "England",
+      "Surrey"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/489.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539840,
+    "date": "1831-07-11",
+    "fixture": "f435",
+    "teams": [
+      "Married",
+      "Single"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/491.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539867,
+    "date": "1831-07-18",
+    "fixture": "f436",
+    "teams": [
+      "A to K",
+      "L to Z"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/492.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539870,
+    "date": "1831-07-25",
+    "fixture": "f437",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/493.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539871,
+    "date": "1831-08-02",
+    "fixture": "f438",
+    "teams": [
+      "Marylebone Cricket Club",
+      "England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/494.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539917,
+    "date": "1832-06-04",
+    "fixture": "f443",
+    "teams": [
+      "Marylebone Cricket Club",
+      "The Bs"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/499.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539918,
+    "date": "1832-06-25",
+    "fixture": "f444",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/500.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539923,
+    "date": "1832-07-02",
+    "fixture": "f445",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge Town Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/501.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539896,
+    "date": "1832-07-09",
+    "fixture": "f446",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/502.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539885,
+    "date": "1832-07-16",
+    "fixture": "f447",
+    "teams": [
+      "Lord Strathavon's XI",
+      "Sir St Vincent Cotton's XI"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/503.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539941,
+    "date": "1832-08-27",
+    "fixture": "f452",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/508.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539967,
+    "date": "1833-06-10",
+    "fixture": "f457",
+    "teams": [
+      "A to K",
+      "L to Z"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/513.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539973,
+    "date": "1833-06-17",
+    "fixture": "f458",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/514.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540067,
+    "date": "1833-07-01",
+    "fixture": "f459",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/515.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540068,
+    "date": "1833-07-08",
+    "fixture": "f460",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/516.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540069,
+    "date": "1833-07-15",
+    "fixture": "f461",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Left-Handed"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/517.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540118,
+    "date": "1834-06-19",
+    "fixture": "f469",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/525.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540139,
+    "date": "1834-07-02",
+    "fixture": "f470",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/526.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540140,
+    "date": "1834-07-07",
+    "fixture": "f471",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/527.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540154,
+    "date": "1834-07-28",
+    "fixture": "f474",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/530.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540271,
+    "date": "1835-06-22",
+    "fixture": "f480",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/536.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540268,
+    "date": "1835-07-06",
+    "fixture": "f482",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/538.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540273,
+    "date": "1835-07-13",
+    "fixture": "f483",
+    "teams": [
+      "Left-Handed",
+      "Right-Handed"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/539.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540302,
+    "date": "1835-07-20",
+    "fixture": "f484",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/540.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540269,
+    "date": "1835-07-24",
+    "fixture": "f485",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/541.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540305,
+    "date": "1835-07-27",
+    "fixture": "f486",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/542.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540413,
+    "date": "1836-06-06",
+    "fixture": "f494",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/550.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540391,
+    "date": "1836-06-13",
+    "fixture": "f496",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/552.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540392,
+    "date": "1836-06-23",
+    "fixture": "f497",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/553.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540393,
+    "date": "1836-06-27",
+    "fixture": "f498",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/554.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540422,
+    "date": "1836-07-04",
+    "fixture": "f499",
+    "teams": [
+      "England",
+      "Kent and Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/555.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540425,
+    "date": "1836-07-11",
+    "fixture": "f500",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/556.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540428,
+    "date": "1836-07-25",
+    "fixture": "f501",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/557.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540508,
+    "date": "1837-06-22",
+    "fixture": "f514",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/570.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540509,
+    "date": "1837-06-26",
+    "fixture": "f515",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/571.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540511,
+    "date": "1837-07-03",
+    "fixture": "f517",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/573.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540513,
+    "date": "1837-07-10",
+    "fixture": "f518",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/574.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540514,
+    "date": "1837-07-17",
+    "fixture": "f519",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/575.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540517,
+    "date": "1837-07-31",
+    "fixture": "f522",
+    "teams": [
+      "Marylebone Cricket Club",
+      "The Bs"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/578.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540617,
+    "date": "1838-06-25",
+    "fixture": "f531",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/587.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540607,
+    "date": "1838-07-02",
+    "fixture": "f532",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/588.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540615,
+    "date": "1838-07-06",
+    "fixture": "f533",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/589.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540618,
+    "date": "1838-07-09",
+    "fixture": "f534",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge Town Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/590.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540619,
+    "date": "1838-07-23",
+    "fixture": "f537",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Left-Handed"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/593.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540620,
+    "date": "1838-07-30",
+    "fixture": "f538",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/594.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540655,
+    "date": "1839-06-13",
+    "fixture": "f546",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/602.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540656,
+    "date": "1839-06-17",
+    "fixture": "f547",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/603.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540673,
+    "date": "1839-06-20",
+    "fixture": "f548",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford and Cambridge Universities"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/604.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540660,
+    "date": "1839-06-24",
+    "fixture": "f549",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/605.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540674,
+    "date": "1839-07-08",
+    "fixture": "f551",
+    "teams": [
+      "Marylebone Cricket Club",
+      "England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/607.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540675,
+    "date": "1839-07-15",
+    "fixture": "f552",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/608.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540676,
+    "date": "1839-07-23",
+    "fixture": "f553",
+    "teams": [
+      "England",
+      "Nottinghamshire and Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/609.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540688,
+    "date": "1839-07-29",
+    "fixture": "f554",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/610.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540758,
+    "date": "1840-06-15",
+    "fixture": "f564",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge Town Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/620.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540760,
+    "date": "1840-06-22",
+    "fixture": "f567",
+    "teams": [
+      "Fast Bowlers",
+      "Slow Bowlers"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/623.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540763,
+    "date": "1840-06-29",
+    "fixture": "f568",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/624.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540764,
+    "date": "1840-07-06",
+    "fixture": "f569",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/625.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540749,
+    "date": "1840-07-08",
+    "fixture": "f570",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/626.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540751,
+    "date": "1840-07-09",
+    "fixture": "f571",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/627.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540765,
+    "date": "1840-07-13",
+    "fixture": "f572",
+    "teams": [
+      "Marylebone Cricket Club",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/628.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540890,
+    "date": "1841-05-31",
+    "fixture": "f580",
+    "teams": [
+      "Marylebone Cricket Club",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/636.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540891,
+    "date": "1841-06-14",
+    "fixture": "f583",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/639.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540892,
+    "date": "1841-06-21",
+    "fixture": "f584",
+    "teams": [
+      "Fast Bowlers",
+      "Slow Bowlers"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/640.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540886,
+    "date": "1841-07-01",
+    "fixture": "f585",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/641.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540896,
+    "date": "1841-07-05",
+    "fixture": "f586",
+    "teams": [
+      "Fast Bowlers",
+      "Slow Bowlers"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/642.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540897,
+    "date": "1841-07-12",
+    "fixture": "f587",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/643.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540887,
+    "date": "1841-07-14",
+    "fixture": "f588",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/644.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540889,
+    "date": "1841-07-16",
+    "fixture": "f589",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/645.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540918,
+    "date": "1841-07-19",
+    "fixture": "f590",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge Town Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/646.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540957,
+    "date": "1842-06-09",
+    "fixture": "f604",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/660.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540958,
+    "date": "1842-06-13",
+    "fixture": "f605",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/661.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540961,
+    "date": "1842-06-20",
+    "fixture": "f606",
+    "teams": [
+      "Marylebone Cricket Club",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/662.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541016,
+    "date": "1842-06-30",
+    "fixture": "f609",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Hampshire"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/665.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541642,
+    "date": "1845-07-07",
+    "fixture": "f689",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Hampshire"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/745.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541800,
+    "date": "1846-06-15",
+    "fixture": "f713",
+    "teams": [
+      "Marylebone Cricket Club",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/769.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541922,
+    "date": "1847-06-07",
+    "fixture": "f737",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/793.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541923,
+    "date": "1847-06-10",
+    "fixture": "f738",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/794.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541924,
+    "date": "1847-06-14",
+    "fixture": "f739",
+    "teams": [
+      "Marylebone Cricket Club",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/795.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 541926,
+    "date": "1847-06-17",
+    "fixture": "f740",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/796.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 542048,
+    "date": "1847-06-28",
+    "fixture": "f743",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/799.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 542054,
+    "date": "1847-07-12",
+    "fixture": "f746",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge Town Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/802.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 542061,
+    "date": "1847-07-26",
+    "fixture": "f750",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/806.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543268,
+    "date": "1849-05-28",
+    "fixture": "f790",
+    "teams": [
+      "Fast Bowlers",
+      "Slow Bowlers"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/846.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543575,
+    "date": "1849-06-11",
+    "fixture": "f793",
+    "teams": [
+      "Married",
+      "Single"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/849.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543577,
+    "date": "1849-06-14",
+    "fixture": "f794",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/850.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543578,
+    "date": "1849-06-18",
+    "fixture": "f795",
+    "teams": [
+      "England",
+      "Surrey"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/851.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543581,
+    "date": "1849-06-21",
+    "fixture": "f797",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/853.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543586,
+    "date": "1849-07-02",
+    "fixture": "f801",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/857.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543761,
+    "date": "1849-07-09",
+    "fixture": "f802",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/858.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543764,
+    "date": "1849-07-16",
+    "fixture": "f804",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/860.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543768,
+    "date": "1849-07-23",
+    "fixture": "f806",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/862.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543979,
+    "date": "1850-05-20",
+    "fixture": "f817",
+    "teams": [
+      "Middlesex",
+      "Surrey"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/875.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544010,
+    "date": "1850-06-10",
+    "fixture": "f821",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/879.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544016,
+    "date": "1850-06-24",
+    "fixture": "f824",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/882.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544017,
+    "date": "1850-06-27",
+    "fixture": "f825",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/883.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544078,
+    "date": "1850-07-15",
+    "fixture": "f831",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/889.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544140,
+    "date": "1850-07-22",
+    "fixture": "f833",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/891.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544143,
+    "date": "1850-07-29",
+    "fixture": "f835",
+    "teams": [
+      "Over 36",
+      "Under 36"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/893.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546097,
+    "date": "1851-05-05",
+    "fixture": "f842",
+    "teams": [
+      "Marylebone Cricket Club and Metropolitan Clubs",
+      "All England Eleven"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/900.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546399,
+    "date": "1851-06-19",
+    "fixture": "f852",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/910.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546202,
+    "date": "1851-06-30",
+    "fixture": "f855",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/913.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546209,
+    "date": "1851-07-07",
+    "fixture": "f858",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/916.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546264,
+    "date": "1851-07-21",
+    "fixture": "f863",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/921.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546338,
+    "date": "1851-07-28",
+    "fixture": "f866",
+    "teams": [
+      "Over 30",
+      "Under 30"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/924.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546571,
+    "date": "1852-05-24",
+    "fixture": "f879",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Manchester"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/937.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546573,
+    "date": "1852-05-31",
+    "fixture": "f880",
+    "teams": [
+      "England",
+      "Surrey and Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/938.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546579,
+    "date": "1852-06-07",
+    "fixture": "f883",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/941.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546582,
+    "date": "1852-06-17",
+    "fixture": "f886",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/944.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546772,
+    "date": "1852-06-28",
+    "fixture": "f889",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/947.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546777,
+    "date": "1853-05-16",
+    "fixture": "f908",
+    "teams": [
+      "England",
+      "Nottinghamshire"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/966.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546842,
+    "date": "1853-05-30",
+    "fixture": "f910",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/968.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546916,
+    "date": "1853-06-14",
+    "fixture": "f914",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/972.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546918,
+    "date": "1853-06-16",
+    "fixture": "f915",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/973.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547112,
+    "date": "1853-06-27",
+    "fixture": "f917",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/975.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547114,
+    "date": "1853-07-04",
+    "fixture": "f918",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/976.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547116,
+    "date": "1853-07-07",
+    "fixture": "f919",
+    "teams": [
+      "Gentlemen of Marylebone Cricket Club",
+      "Gentlemen of England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/977.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547212,
+    "date": "1853-07-25",
+    "fixture": "f925",
+    "teams": [
+      "England",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/983.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547270,
+    "date": "1854-06-12",
+    "fixture": "f939",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/997.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547287,
+    "date": "1854-06-26",
+    "fixture": "f943",
+    "teams": [
+      "Gentlemen of Marylebone Cricket Club",
+      "Gentlemen of England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1001.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547410,
+    "date": "1854-07-03",
+    "fixture": "f947",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1005.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547411,
+    "date": "1854-07-06",
+    "fixture": "f948",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1006.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547414,
+    "date": "1854-07-13",
+    "fixture": "f949",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1007.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547568,
+    "date": "1854-07-24",
+    "fixture": "f952",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1010.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547574,
+    "date": "1854-07-31",
+    "fixture": "f954",
+    "teams": [
+      "Marylebone Cricket Club",
+      "England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1012.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547644,
+    "date": "1855-05-28",
+    "fixture": "f966",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1024.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547647,
+    "date": "1855-06-04",
+    "fixture": "f968",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey Club"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1026.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547651,
+    "date": "1855-06-25",
+    "fixture": "f972",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Gentlemen of England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1030.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547654,
+    "date": "1855-07-05",
+    "fixture": "f974",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1032.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547659,
+    "date": "1855-07-16",
+    "fixture": "f978",
+    "teams": [
+      "England",
+      "Surrey and Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1036.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 548021,
+    "date": "1856-05-26",
+    "fixture": "f992",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1050.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 548214,
+    "date": "1856-06-30",
+    "fixture": "f997",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1055.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 548220,
+    "date": "1856-07-07",
+    "fixture": "f999",
+    "teams": [
+      "England",
+      "Kent and Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1057.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 549250,
+    "date": "1856-07-24",
+    "fixture": "f1004",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Surrey and Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1062.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 550866,
+    "date": "1856-07-28",
+    "fixture": "f1005",
+    "teams": [
+      "Marylebone Cricket Club",
+      "England"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1063.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 551113,
+    "date": "1857-06-08",
+    "fixture": "f1018",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Kent"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1076.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 551116,
+    "date": "1857-06-15",
+    "fixture": "f1020",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1078.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 555397,
+    "date": "1857-07-13",
+    "fixture": "f1029",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1087.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 555401,
+    "date": "1857-07-20",
+    "fixture": "f1032",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1090.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 555406,
+    "date": "1857-07-23",
+    "fixture": "f1033",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent and Sussex"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1091.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 555409,
+    "date": "1857-07-27",
+    "fixture": "f1034",
+    "teams": [
+      "All England Eleven",
+      "United England Eleven"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1092.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 531690,
+    "date": "1896-06-11",
+    "fixture": "f4457",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Australians"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/4/4549.html",
+    "status": "unavailable",
+    "checked_utc": "2026-12-20"
+  }
+]

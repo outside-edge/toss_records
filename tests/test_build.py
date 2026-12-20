@@ -40,6 +40,33 @@ class TestRecords(unittest.TestCase):
         )
         self.assertFalse(any(r["winner"] for r in youth))
 
+    def test_follow_up(self):
+        leads = [r for r in self.rows if "follow_up" in r]
+        self.assertEqual(len(leads), 282)
+        self.assertEqual(sum(r["status"] == "hold" for r in leads), 28)
+        self.assertEqual(
+            self.by_id[220410]["reason"], "conflicting toss winners"
+        )
+        lords = [r for r in leads if "fixture" in r["follow_up"]]
+        self.assertEqual(len({r["follow_up"]["url"] for r in lords}), 169)
+        self.assertEqual(
+            Counter(r["follow_up"]["status"] for r in lords),
+            {"unknown": 22, "unavailable": 147},
+        )
+        for r in lords:
+            lead = r["follow_up"]
+            self.assertEqual(lead["date"], r["date_raw"])
+            if lead["status"] == "unknown":
+                self.assertEqual(r["cross_check"]["url"], lead["url"])
+        shield = [r for r in leads if "espn_url" in r["follow_up"]]
+        self.assertEqual(len({r["follow_up"]["espn_url"] for r in shield}), 85)
+        for r in shield:
+            lead = r["follow_up"]
+            self.assertEqual(lead["espn_toss"], "blank")
+            self.assertEqual(
+                {lead["team1"], lead["team2"]}, {r["team1"], r["team2"]}
+            )
+
     def test_shield(self):
         cards = [
             r["evidence"] for r in self.rows if "ss" in (r["evidence"] or {})

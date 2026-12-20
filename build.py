@@ -80,6 +80,12 @@ def adjudicate(row, card):
 
 
 def build():
+    follow_up = {}
+    for name in ("shield_leads", "lords_leads", "held_checks"):
+        for lead in json.loads(Path(f"sources/{name}.json").read_text()):
+            if lead["id"] in follow_up:
+                raise ValueError("Duplicate follow-up")
+            follow_up[lead["id"]] = lead
     checks = {}
     path = Path("sources/cross_checks.json")
     for check in json.loads(path.read_text()):
@@ -102,6 +108,14 @@ def build():
         seen.add(key)
         card = cards.pop(key, None)
         status, reason = adjudicate(row, card)
+        lead = follow_up.pop(key, None)
+        if lead:
+            if status not in {"hold", "missing"} or not lead["url"].startswith(
+                "https://"
+            ):
+                raise ValueError(f"{key}: invalid follow-up")
+            if lead.get("status") == "conflict":
+                status, reason = "hold", "conflicting toss winners"
         publish = status in {"restore", "control"}
         source = card or row["youth"]
         check = checks.pop(key, None)
@@ -140,12 +154,15 @@ def build():
                 ),
                 "evidence": source,
                 **({"cross_check": check} if check else {}),
+                **({"follow_up": lead} if lead else {}),
                 "original": row,
             }
         )
     # The tournament also includes 17 already observed fixtures.
     if len(checks) != 17 or not set(checks) <= set(range(329617, 329667)):
         raise ValueError("Unexpected unmatched cross-check")
+    if follow_up:
+        raise ValueError("Unmatched follow-up")
     if cards:
         raise ValueError("Unmatched evidence")
     return records

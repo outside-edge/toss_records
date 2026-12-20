@@ -1,5 +1,7 @@
 """Compare retained matches and missing tosses with a full Cricsheet ZIP."""
 
+import csv
+import gzip
 import hashlib
 import json
 import subprocess
@@ -56,11 +58,19 @@ def compare(match, info):
 
 def validate(path):
     matches = {str(row["id"]): row for row in rows("matches")}
-    missing = {str(row["id"]): row for row in rows("toss_review")}
-    pairs = {
-        (m["date_raw"], frozenset(map(team, [m["team1"], m["team2"]])))
-        for m in missing.values()
+    missing = {
+        str(row["id"]): row["date"]
+        for row in rows("exclusions")
+        if row["status"] == "missing toss"
     }
+    pairs = set()
+    with gzip.open("../fairly_random/data/raw/matches.csv.gz", "rt") as f:
+        for row in csv.DictReader(f):
+            key = Path(row["url"]).stem
+            if key in missing:
+                sides = frozenset(map(team, [row["team1"], row["team2"]]))
+                pairs.add((missing[key], sides))
+    print("Missing tosses checked", len(missing))
     with path.open("rb") as source:
         print("SHA-256", hashlib.file_digest(source, "sha256").hexdigest())
     seen = set()

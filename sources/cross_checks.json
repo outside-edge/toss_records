@@ -1010,5 +1010,17 @@
     "url": "https://cricketarchive.com/Archive/Scorecards/132/132919.html",
     "status": "unknown",
     "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544140,
+    "date": "1850-07-22",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "result": "Players won by an innings and 48 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/891.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
   }
 ]
