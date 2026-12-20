@@ -5,6 +5,7 @@ batting side is checked separately from the reported toss winner.
 
 | Match | Date | Sides | Toss winner | Decision | Batted first | Source |
 |---|---|---|---|---|---|---|
+| [67452](https://www.espncricinfo.com/matches/engine/match/67452.html) | 1976-10-31 | India Women v West Indies Women | West Indies Women | bat | West Indies Women | [wt52](https://www.cricketarchive.com/Archive/Scorecards/36/36625.html) |
 | [357251](https://www.espncricinfo.com/matches/engine/match/357251.html) | 1977-11-04 | Queensland v Victoria | Queensland | bat | Queensland | [ss910](https://www.cricketarchive.com/Queensland/Scorecards/37/37588.html) |
 | [357253](https://www.espncricinfo.com/matches/engine/match/357253.html) | 1977-11-11 | South Australia v New South Wales | New South Wales | field | South Australia | [ss912](https://cricketarchive.com/Archive/Scorecards/37/37605.html) |
 | [357254](https://www.espncricinfo.com/matches/engine/match/357254.html) | 1977-11-12 | Western Australia v Queensland | Queensland | bat | Queensland | [ss913](https://www.cricketarchive.com/Queensland/Scorecards/37/37609.html) |

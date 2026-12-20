@@ -18,7 +18,7 @@ class TestRecords(unittest.TestCase):
         self.assertEqual(len(self.by_id), 1334)
         self.assertEqual(
             Counter(r["status"] for r in self.rows),
-            dict(control=62, restore=59, hold=24, missing=1189),
+            dict(control=62, restore=60, hold=24, missing=1188),
         )
         for row in self.rows:
             self.assertTrue(row["source"].startswith("https://"))
@@ -36,6 +36,8 @@ class TestRecords(unittest.TestCase):
         self.assertEqual(self.by_id[357251]["winner"], "Queensland")
         self.assertEqual(self.by_id[357253]["choice"], "field")
         self.assertEqual(self.by_id[67505]["winner"], "Sri Lanka Women")
+        self.assertEqual(self.by_id[67452]["winner"], "West Indies Women")
+        self.assertEqual(self.by_id[67452]["choice"], "bat")
         self.assertEqual(self.by_id[220410]["status"], "hold")
 
     def test_bad_source_fails(self):

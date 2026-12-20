@@ -24,7 +24,7 @@ def catalog(rows):
             f"| [{row['id']}]({row['original']['scorecard']}) "
             f"| {row['date_raw']} | {row['team1']} v {row['team2']} "
             f"| {row['winner']} | {row['choice']} | {proof['first']} "
-            f"| [{proof.get('ss', 'PCB 7326')}]({row['source']}) |"
+            f"| [{proof.get('ss') or proof['label']}]({row['source']}) |"
         )
     return "\n".join(lines) + "\n"
 

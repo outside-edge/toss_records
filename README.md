@@ -1,6 +1,6 @@
 # Cricket toss records
 
-[Browse the 59 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
+[Browse the 60 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
 Each line is one JSON object keyed by the ESPN scorecard number. The data
 cover the original 1,272 missing tosses in Fairly Random plus 62 comparison
 matches whose tosses were already recorded.
@@ -34,9 +34,12 @@ our review, not the date a search engine crawled a page.
   supported Shield matches span 1977–86 and include 51 involving Queensland.
   These are targeted cases, not a representative validation sample.
 - [Other evidence](sources/other.json) includes a PCB scorecard corroborated
-  by a later ESPN export. We hold one 1970 lead without an explicit choice
+  by a later ESPN export. CricketArchive wt52 names West Indies Women
+  as choosing to bat in Bangalore on October 31, 1976. The older ESPN
+  card says the toss is unknown. Both links are in the receipt.
+  We hold one 1970 lead without an explicit choice
   and 23 youth claims consistent with an automatic batting-first default.
-  The remaining 1,189 lack a usable candidate. Missing evidence here does
+  The remaining 1,188 lack a usable candidate. Missing evidence here does
   not establish that there was no toss.
 
 ## Rebuild

@@ -8,7 +8,8 @@
     "choice": "bat",
     "first": "Sri Lanka Women",
     "result": "Sri Lanka Women won by 309 runs",
-    "url": "https://www.pcb.com.pk/match_detail.php?match_id=7326"
+    "url": "https://www.pcb.com.pk/match_detail.php?match_id=7326",
+    "label": "PCB 7326"
   },
   {
     "id": 220410,
@@ -17,5 +18,18 @@
     "first": "England XI",
     "url": "https://i.imgci.com/db/ARCHIVE/1970S/1970/R-O-W_IN_ENG/R-O-W_ENG_17-22JUN1970.html",
     "unknown_at": "https://cricketarchive.com/Archive/Scorecards/30/30939.html"
+  },
+  {
+    "id": 67452,
+    "label": "wt52",
+    "date": "1976-10-31",
+    "team1": "India Women",
+    "team2": "West Indies Women",
+    "toss": "West Indies Women",
+    "choice": "bat",
+    "first": "West Indies Women",
+    "result": "Match drawn",
+    "url": "https://www.cricketarchive.com/Archive/Scorecards/36/36625.html",
+    "unknown_at": "https://i.imgci.com/db/ARCHIVE/1970S/1976-77/OTHERS%2BICC/WI-WOMEN_IN_IND/WI-WOMEN_IND-WOMEN_WT1_31OCT-02NOV1976.html"
   }
 ]
