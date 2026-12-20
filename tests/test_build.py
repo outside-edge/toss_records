@@ -1,0 +1,53 @@
+import unittest
+from collections import Counter
+from pathlib import Path
+
+from build import adjudicate, build, render
+
+
+class TestRecords(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = build()
+        cls.by_id = {r["id"]: r for r in cls.rows}
+
+    def test_release_matches_receipts(self):
+        self.assertEqual(
+            render(self.rows), Path("data/records.jsonl").read_text()
+        )
+        self.assertEqual(len(self.by_id), 1334)
+        self.assertEqual(
+            Counter(r["status"] for r in self.rows),
+            dict(control=62, restore=59, hold=24, missing=1189),
+        )
+        for row in self.rows:
+            self.assertTrue(row["source"].startswith("https://"))
+            self.assertIn(str(row["id"]), row["original"]["scorecard"])
+            if row["status"] in {"hold", "missing"}:
+                self.assertIsNone(row["winner"])
+                self.assertIsNone(row["choice"])
+
+    def test_shield(self):
+        cards = [
+            r["evidence"] for r in self.rows if "ss" in (r["evidence"] or {})
+        ]
+        self.assertEqual(len(set(c["ss"] for c in cards)), 120)
+        self.assertEqual(len(set(c["url"] for c in cards)), 120)
+        self.assertEqual(self.by_id[357251]["winner"], "Queensland")
+        self.assertEqual(self.by_id[357253]["choice"], "field")
+        self.assertEqual(self.by_id[67505]["winner"], "Sri Lanka Women")
+        self.assertEqual(self.by_id[220410]["status"], "hold")
+
+    def test_bad_source_fails(self):
+        row = self.by_id[357251]
+        for key, value in {
+            "toss": "Victoria",
+            "first": "Unknown",
+            "choice": "field",
+            "date": "1977-11-05",
+            "team1": "Tasmania",
+            "result": "Match drawn",
+            "url": "",
+        }.items():
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adjudicate(row["original"], {**row["evidence"], key: value})

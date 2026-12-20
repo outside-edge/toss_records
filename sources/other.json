@@ -1,0 +1,21 @@
+[
+  {
+    "id": 67505,
+    "date": "1998-04-17",
+    "team1": "Sri Lanka Women",
+    "team2": "Pakistan Women",
+    "toss": "Sri Lanka Women",
+    "choice": "bat",
+    "first": "Sri Lanka Women",
+    "result": "Sri Lanka Women won by 309 runs",
+    "url": "https://www.pcb.com.pk/match_detail.php?match_id=7326"
+  },
+  {
+    "id": 220410,
+    "toss": "England XI",
+    "choice": null,
+    "first": "England XI",
+    "url": "https://i.imgci.com/db/ARCHIVE/1970S/1970/R-O-W_IN_ENG/R-O-W_ENG_17-22JUN1970.html",
+    "unknown_at": "https://cricketarchive.com/Archive/Scorecards/30/30939.html"
+  }
+]
