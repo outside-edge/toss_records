@@ -192,6 +192,18 @@
     "url": "https://cricketarchive.com/Queensland/Scorecards/36/36855.html"
   },
   {
+    "id": 357250,
+    "ss": "ss909",
+    "date": "1977-10-29",
+    "team1": "Western Australia",
+    "team2": "Tasmania",
+    "toss": "Western Australia",
+    "choice": "field",
+    "first": "Tasmania",
+    "result": "Western Australia won by an innings and 14 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/37/37579.html"
+  },
+  {
     "id": 357251,
     "ss": "ss910",
     "date": "1977-11-04",
@@ -264,6 +276,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/37/37765.html"
   },
   {
+    "id": 357264,
+    "ss": "ss923",
+    "date": "1978-01-14",
+    "team1": "Western Australia",
+    "team2": "Victoria",
+    "toss": "Victoria",
+    "choice": "field",
+    "first": "Western Australia",
+    "result": "Western Australia won by 205 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/37/37769.html"
+  },
+  {
     "id": 357265,
     "ss": "ss924",
     "date": "1978-02-10",
@@ -322,6 +346,18 @@
     "first": "Western Australia",
     "result": "Match drawn",
     "url": "https://cricketarchive.com/Queensland/Scorecards/38/38626.html"
+  },
+  {
+    "id": 357278,
+    "ss": "ss937",
+    "date": "1978-11-18",
+    "team1": "South Australia",
+    "team2": "Tasmania",
+    "toss": "South Australia",
+    "choice": "field",
+    "first": "Tasmania",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Archive/Scorecards/38/38643.html"
   },
   {
     "id": 357283,
@@ -384,6 +420,18 @@
     "url": "https://cricketarchive.com/Queensland/Scorecards/38/38901.html"
   },
   {
+    "id": 357297,
+    "ss": "ss956",
+    "date": "1979-02-24",
+    "team1": "South Australia",
+    "team2": "Queensland",
+    "toss": "South Australia",
+    "choice": "field",
+    "first": "Queensland",
+    "result": "South Australia won by 9 wickets",
+    "url": "https://cricketarchive.com/Queensland/Scorecards/38/38915.html"
+  },
+  {
     "id": 357298,
     "ss": "ss957",
     "date": "1979-03-02",
@@ -444,6 +492,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/39/39806.html"
   },
   {
+    "id": 357309,
+    "ss": "ss968",
+    "date": "1979-12-14",
+    "team1": "Victoria",
+    "team2": "South Australia",
+    "toss": "Victoria",
+    "choice": "field",
+    "first": "South Australia",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Archive/Scorecards/39/39824.html"
+  },
+  {
     "id": 357310,
     "ss": "ss969",
     "date": "1979-12-15",
@@ -456,6 +516,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/39/39825.html"
   },
   {
+    "id": 357312,
+    "ss": "ss971",
+    "date": "1979-12-21",
+    "team1": "Western Australia",
+    "team2": "Tasmania",
+    "toss": "Tasmania",
+    "choice": "bat",
+    "first": "Tasmania",
+    "result": "Western Australia won by 7 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/39/39835.html"
+  },
+  {
     "id": 357315,
     "ss": "ss974",
     "date": "1980-01-19",
@@ -466,6 +538,18 @@
     "first": "New South Wales",
     "result": "Match drawn",
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/39/39911.html"
+  },
+  {
+    "id": 357317,
+    "ss": "ss976",
+    "date": "1980-01-26",
+    "team1": "Western Australia",
+    "team2": "Victoria",
+    "toss": "Western Australia",
+    "choice": "bat",
+    "first": "Western Australia",
+    "result": "Victoria won by 8 wickets",
+    "url": "https://www.cricketarchive.com/Archive/Scorecards/39/39928.html"
   },
   {
     "id": 357318,
@@ -612,6 +696,29 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/40/40975.html"
   },
   {
+    "id": 357349,
+    "ss": "ss1008",
+    "date": "1981-03-06",
+    "team1": "Western Australia",
+    "team2": "Queensland",
+    "toss": "Queensland",
+    "choice": "field",
+    "first": "Western Australia",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Queensland/Scorecards/40/40992.html",
+    "date_review": {
+      "espn_date": "1981-03-07",
+      "espn_url": "https://i.imgci.com/db/ARCHIVE/1980S/1980-81/AUS_LOCAL/SS/WA_QLD_SS_07-10MAR1981.html",
+      "venue": "Western Australia Cricket Association Ground, Perth",
+      "umpires": [
+        "PJ McConnell",
+        "DG Weser"
+      ],
+      "first_innings_match": "G Shipperd run out 140, Western Australia 305 for 8 declared in 85.3 overs",
+      "action": "Keep ESPN date pending independent confirmation"
+    }
+  },
+  {
     "id": 357350,
     "ss": "ss1009",
     "date": "1981-10-16",
@@ -660,6 +767,29 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/41/41801.html"
   },
   {
+    "id": 357359,
+    "ss": "ss1018",
+    "date": "1981-12-18",
+    "team1": "Queensland",
+    "team2": "South Australia",
+    "toss": "Queensland",
+    "choice": "bat",
+    "first": "Queensland",
+    "result": "Match drawn",
+    "url": "https://www.cricketarchive.com/Queensland/Scorecards/41/41868.html",
+    "date_review": {
+      "espn_date": "1981-12-17",
+      "espn_url": "https://i.imgci.com/db/ARCHIVE/1980S/1981-82/AUS_LOCAL/SS/QLD_SOA_SS_17-20DEC1981.html",
+      "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "umpires": [
+        "RB Philippe",
+        "JTC Taylor"
+      ],
+      "first_innings_match": "KC Wessels c Wright b Winter 23",
+      "action": "Keep ESPN date pending independent confirmation"
+    }
+  },
+  {
     "id": 357361,
     "ss": "ss1020",
     "date": "1982-01-08",
@@ -670,6 +800,18 @@
     "first": "South Australia",
     "result": "South Australia won by an innings and 93 runs",
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/41/41919.html"
+  },
+  {
+    "id": 357363,
+    "ss": "ss1022",
+    "date": "1982-01-15",
+    "team1": "Tasmania",
+    "team2": "New South Wales",
+    "toss": "Tasmania",
+    "choice": "field",
+    "first": "New South Wales",
+    "result": "New South Wales won by 63 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/41/41949.html"
   },
   {
     "id": 357364,
@@ -696,6 +838,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/41/41998.html"
   },
   {
+    "id": 357369,
+    "ss": "ss1028",
+    "date": "1982-02-12",
+    "team1": "Victoria",
+    "team2": "Queensland",
+    "toss": "Queensland",
+    "choice": "bat",
+    "first": "Queensland",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Queensland/Scorecards/42/42042.html"
+  },
+  {
     "id": 357371,
     "ss": "ss1030",
     "date": "1982-02-19",
@@ -706,6 +860,18 @@
     "first": "Tasmania",
     "result": "Match drawn",
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/42/42074.html"
+  },
+  {
+    "id": 357373,
+    "ss": "ss1032",
+    "date": "1982-02-26",
+    "team1": "South Australia",
+    "team2": "Victoria",
+    "toss": "Victoria",
+    "choice": "bat",
+    "first": "Victoria",
+    "result": "South Australia won by 9 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/42/42088.html"
   },
   {
     "id": 357374,
@@ -768,6 +934,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/43/43037.html"
   },
   {
+    "id": 357391,
+    "ss": "ss1051",
+    "date": "1982-12-31",
+    "team1": "Tasmania",
+    "team2": "South Australia",
+    "toss": "South Australia",
+    "choice": "bat",
+    "first": "South Australia",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Archive/Scorecards/43/43107.html"
+  },
+  {
     "id": 357392,
     "ss": "ss1052",
     "date": "1983-01-08",
@@ -814,6 +992,18 @@
     "first": "Queensland",
     "result": "New South Wales won by 4 wickets",
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/43/43273.html"
+  },
+  {
+    "id": 357400,
+    "ss": "ss1060",
+    "date": "1983-02-19",
+    "team1": "Western Australia",
+    "team2": "Tasmania",
+    "toss": "Western Australia",
+    "choice": "bat",
+    "first": "Western Australia",
+    "result": "Match drawn",
+    "url": "https://www.cricketarchive.com/Archive/Scorecards/43/43278.html"
   },
   {
     "id": 357403,
@@ -1044,6 +1234,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/45/45419.html"
   },
   {
+    "id": 357451,
+    "ss": "ss1111",
+    "date": "1984-12-20",
+    "team1": "Tasmania",
+    "team2": "South Australia",
+    "toss": "South Australia",
+    "choice": "field",
+    "first": "Tasmania",
+    "result": "South Australia won by 2 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/45/45433.html"
+  },
+  {
     "id": 357454,
     "ss": "ss1114",
     "date": "1985-01-11",
@@ -1054,6 +1256,30 @@
     "first": "Queensland",
     "result": "Match drawn",
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/45/45514.html"
+  },
+  {
+    "id": 357456,
+    "ss": "ss1116",
+    "date": "1985-01-17",
+    "team1": "South Australia",
+    "team2": "Victoria",
+    "toss": "Victoria",
+    "choice": "bat",
+    "first": "Victoria",
+    "result": "South Australia won by an innings and 94 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/45/45543.html"
+  },
+  {
+    "id": 357457,
+    "ss": "ss1117",
+    "date": "1985-01-17",
+    "team1": "Western Australia",
+    "team2": "Queensland",
+    "toss": "Queensland",
+    "choice": "bat",
+    "first": "Queensland",
+    "result": "Western Australia won by 2 wickets",
+    "url": "https://www.cricketarchive.com/Queensland/Scorecards/45/45544.html"
   },
   {
     "id": 357458,
@@ -1080,6 +1306,18 @@
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/45/45658.html"
   },
   {
+    "id": 357464,
+    "ss": "ss1124",
+    "date": "1985-03-01",
+    "team1": "South Australia",
+    "team2": "Queensland",
+    "toss": "South Australia",
+    "choice": "bat",
+    "first": "South Australia",
+    "result": "South Australia won by 12 runs",
+    "url": "https://www.cricketarchive.com/Queensland/Scorecards/45/45686.html"
+  },
+  {
     "id": 357466,
     "ss": "ss1126",
     "date": "1985-03-15",
@@ -1102,6 +1340,18 @@
     "first": "Victoria",
     "result": "Match drawn",
     "url": "https://www.cricketarchive.com/Queensland/Scorecards/46/46532.html"
+  },
+  {
+    "id": 357472,
+    "ss": "ss1132",
+    "date": "1985-11-08",
+    "team1": "Victoria",
+    "team2": "Tasmania",
+    "toss": "Victoria",
+    "choice": "field",
+    "first": "Tasmania",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Archive/Scorecards/46/46582.html"
   },
   {
     "id": 357476,
@@ -1138,6 +1388,18 @@
     "first": "South Australia",
     "result": "New South Wales won by an innings and 115 runs",
     "url": "https://cricketarchive.com/Archive/Scorecards/46/46688.html"
+  },
+  {
+    "id": 357480,
+    "ss": "ss1140",
+    "date": "1985-12-13",
+    "team1": "Victoria",
+    "team2": "Queensland",
+    "toss": "Victoria",
+    "choice": "field",
+    "first": "Queensland",
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Queensland/Scorecards/46/46689.html"
   },
   {
     "id": 357481,

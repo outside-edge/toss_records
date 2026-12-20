@@ -18,7 +18,7 @@ class TestRecords(unittest.TestCase):
         self.assertEqual(len(self.by_id), 1334)
         self.assertEqual(
             Counter(r["status"] for r in self.rows),
-            dict(control=62, restore=60, hold=24, missing=1188),
+            dict(control=62, restore=80, hold=24, missing=1168),
         )
         for row in self.rows:
             self.assertTrue(row["source"].startswith("https://"))
@@ -31,14 +31,24 @@ class TestRecords(unittest.TestCase):
         cards = [
             r["evidence"] for r in self.rows if "ss" in (r["evidence"] or {})
         ]
-        self.assertEqual(len(set(c["ss"] for c in cards)), 120)
-        self.assertEqual(len(set(c["url"] for c in cards)), 120)
+        self.assertEqual(len(set(c["ss"] for c in cards)), 140)
+        self.assertEqual(len(set(c["url"] for c in cards)), 140)
         self.assertEqual(self.by_id[357251]["winner"], "Queensland")
         self.assertEqual(self.by_id[357253]["choice"], "field")
         self.assertEqual(self.by_id[67505]["winner"], "Sri Lanka Women")
         self.assertEqual(self.by_id[67452]["winner"], "West Indies Women")
         self.assertEqual(self.by_id[67452]["choice"], "bat")
         self.assertEqual(self.by_id[220410]["status"], "hold")
+
+    def test_date_review(self):
+        for key in (357349, 357359):
+            row = self.by_id[key]
+            self.assertEqual(row["winner"], "Queensland")
+            for change in ({"date_review": None}, {"date": "1981-03-08"}):
+                with self.assertRaises(ValueError):
+                    adjudicate(row["original"], {**row["evidence"], **change})
+        self.assertEqual(self.by_id[357391]["evidence"]["date"], "1982-12-31")
+        self.assertEqual(self.by_id[357297]["choice"], "field")
 
     def test_bad_source_fails(self):
         row = self.by_id[357251]

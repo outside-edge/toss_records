@@ -20,9 +20,13 @@ def catalog(rows):
         if row["status"] != "restore":
             continue
         proof = row["evidence"]
+        date = row["date_raw"]
+        if "date_review" in proof:
+            url = proof["date_review"]["espn_url"]
+            date = f"[{date}]({url}) (archive {proof['date']})"
         lines.append(
             f"| [{row['id']}]({row['original']['scorecard']}) "
-            f"| {row['date_raw']} | {row['team1']} v {row['team2']} "
+            f"| {date} | {row['team1']} v {row['team2']} "
             f"| {row['winner']} | {row['choice']} | {proof['first']} "
             f"| [{proof.get('ss') or proof['label']}]({row['source']}) |"
         )

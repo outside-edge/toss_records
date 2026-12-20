@@ -7,6 +7,14 @@ from pathlib import Path
 CHECKED = "2026-12-20"
 
 
+# Only these two fixtures have matching umpires and player scores
+# documented on a second card despite a conflicting start date.
+DATE_REVIEWS = {
+    357349: ("ss1008", "1981-03-07", "1981-03-06"),
+    357359: ("ss1018", "1981-12-17", "1981-12-18"),
+}
+
+
 def adjudicate(row, card):
     history = row["history"]
     if card is None:
@@ -19,10 +27,22 @@ def adjudicate(row, card):
         return "hold", "single report without explicit choice"
     key = row["id"]
     fields = ("id", "team1", "team2")
-    if (
-        any(row[k] != card[k] for k in fields)
-        or row["date_raw"] != card["date"]
-    ):
+    review = card.get("date_review")
+    if key in DATE_REVIEWS:
+        dates = card.get("ss"), row["date_raw"], card["date"]
+        if (
+            dates != DATE_REVIEWS[key]
+            or not review
+            or review["espn_date"] != row["date_raw"]
+            or not review["espn_url"].startswith("https://i.imgci.com/")
+            or len(set(review["umpires"])) != 2
+            or not review["venue"]
+            or not review["first_innings_match"]
+        ):
+            raise ValueError(f"{key}: invalid date review")
+    elif row["date_raw"] != card["date"] or review:
+        raise ValueError(f"{key}: fixture mismatch")
+    if any(row[k] != card[k] for k in fields):
         raise ValueError(f"{key}: fixture mismatch")
     if row["result"].casefold() != card["result"].split(" (")[0].casefold():
         raise ValueError(f"{key}: result mismatch")
@@ -49,6 +69,8 @@ def adjudicate(row, card):
         first = row["team2" if row["original_choice"] == "1" else "team1"]
         if card["first"] != first:
             raise ValueError(f"{key}: recheck original innings order")
+    if review:
+        return "restore", "umpires and batting line agree, dates disputed"
     return "restore", "explicit toss and choice, fixture and innings agree"
 
 

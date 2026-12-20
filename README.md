@@ -1,6 +1,6 @@
 # Cricket toss records
 
-[Browse the 60 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
+[Browse the 80 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
 Each line is one JSON object keyed by the ESPN scorecard number. The data
 cover the original 1,272 missing tosses in Fairly Random plus 62 comparison
 matches whose tosses were already recorded.
@@ -26,12 +26,15 @@ our review, not the date a search engine crawled a page.
   teams, start date, toss, decision, first batting side and result. Search
   coverage is incomplete. Direct access may require a subscription. No full
   scorecards or archived page copies are redistributed.
-- We matched on both sides, date and result. The first batting side must
+- We matched both sides and the result. Start dates match except for
+  ss1008 and ss1018. For each, the two sources agree on the ground,
+  umpires and a first-innings batting line. The receipts show both dates.
+  We retain ESPN's date pending independent confirmation. The first batting side must
   agree with the explicitly stated choice. A match won by the first batting
   team cannot identify who won the toss. The original client could supply
   team two by default. We use its inferred innings order only as a check.
-- In 62 controls both the toss winner and decision agreed. The 58 newly
-  supported Shield matches span 1977–86 and include 51 involving Queensland.
+- In 62 controls both the toss winner and decision agreed. The 78 newly
+  supported Shield matches span 1977–86 and include 58 involving Queensland.
   These are targeted cases, not a representative validation sample.
 - [Other evidence](sources/other.json) includes a PCB scorecard corroborated
   by a later ESPN export. CricketArchive wt52 names West Indies Women
@@ -39,7 +42,7 @@ our review, not the date a search engine crawled a page.
   card says the toss is unknown. Both links are in the receipt.
   We hold one 1970 lead without an explicit choice
   and 23 youth claims consistent with an automatic batting-first default.
-  The remaining 1,188 lack a usable candidate. Missing evidence here does
+  The remaining 1,168 lack a usable candidate. Missing evidence here does
   not establish that there was no toss.
 
 ## Rebuild
