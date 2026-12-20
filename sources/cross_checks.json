@@ -1,0 +1,1014 @@
+[
+  {
+    "id": 329617,
+    "date": "1998-01-11",
+    "teams": [
+      "South Africa Under-19s",
+      "India Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65171.html",
+    "checked_utc": "2026-12-20",
+    "result": "South Africa Under-19s won by 4 wickets",
+    "status": "reported",
+    "winner": "India Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329618,
+    "date": "1998-01-12",
+    "teams": [
+      "Australia Under-19s",
+      "Zimbabwe Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65177.html",
+    "checked_utc": "2026-12-20",
+    "result": "Australia Under-19s won by 103 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329619,
+    "date": "1998-01-12",
+    "teams": [
+      "Bangladesh Under-19s",
+      "Namibia Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65178.html",
+    "checked_utc": "2026-12-20",
+    "result": "Bangladesh Under-19s won by 4 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329620,
+    "date": "1998-01-12",
+    "teams": [
+      "Denmark Under-19s",
+      "Ireland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65179.html",
+    "checked_utc": "2026-12-20",
+    "result": "Denmark Under-19s won by 2 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329621,
+    "date": "1998-01-12",
+    "teams": [
+      "England Under-19s",
+      "New Zealand Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65180.html",
+    "checked_utc": "2026-12-20",
+    "result": "England Under-19s won by 4 wickets",
+    "status": "reported",
+    "winner": "New Zealand Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329622,
+    "date": "1998-01-12",
+    "teams": [
+      "Kenya Under-19s",
+      "Scotland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65181.html",
+    "checked_utc": "2026-12-20",
+    "result": "Kenya Under-19s won by 8 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329623,
+    "date": "1998-01-12",
+    "teams": [
+      "Pakistan Under-19s",
+      "Sri Lanka Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65182.html",
+    "checked_utc": "2026-12-20",
+    "result": "Pakistan Under-19s won by 7 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329624,
+    "date": "1998-01-13",
+    "teams": [
+      "Australia Under-19s",
+      "West Indies Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65184.html",
+    "checked_utc": "2026-12-20",
+    "result": "Australia Under-19s won by 71 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329625,
+    "date": "1998-01-13",
+    "teams": [
+      "Bangladesh Under-19s",
+      "New Zealand Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65185.html",
+    "checked_utc": "2026-12-20",
+    "result": "New Zealand Under-19s won by 99 runs",
+    "status": "reported",
+    "winner": "Bangladesh Under-19s",
+    "choice": "field"
+  },
+  {
+    "id": 329626,
+    "date": "1998-01-13",
+    "teams": [
+      "Denmark Under-19s",
+      "Pakistan Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65186.html",
+    "checked_utc": "2026-12-20",
+    "result": "Pakistan Under-19s won by 277 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329627,
+    "date": "1998-01-13",
+    "teams": [
+      "England Under-19s",
+      "Namibia Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65187.html",
+    "checked_utc": "2026-12-20",
+    "result": "England Under-19s won by 3 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329628,
+    "date": "1998-01-13",
+    "teams": [
+      "India Under-19s",
+      "Scotland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65188.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329629,
+    "date": "1998-01-13",
+    "teams": [
+      "Ireland Under-19s",
+      "Sri Lanka Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65189.html",
+    "checked_utc": "2026-12-20",
+    "result": "Sri Lanka Under-19s won by 2 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329630,
+    "date": "1998-01-13",
+    "teams": [
+      "Papua New Guinea Under-19s",
+      "Zimbabwe Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65190.html",
+    "checked_utc": "2026-12-20",
+    "result": "Zimbabwe Under-19s won by 147 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329631,
+    "date": "1998-01-13",
+    "teams": [
+      "South Africa Under-19s",
+      "Kenya Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65191.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329632,
+    "date": "1998-01-14",
+    "teams": [
+      "Papua New Guinea Under-19s",
+      "West Indies Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65200.html",
+    "checked_utc": "2026-12-20",
+    "result": "West Indies Under-19s won by 10 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329633,
+    "date": "1998-01-15",
+    "teams": [
+      "Australia Under-19s",
+      "Papua New Guinea Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65205.html",
+    "checked_utc": "2026-12-20",
+    "result": "Australia Under-19s won by 259 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329634,
+    "date": "1998-01-15",
+    "teams": [
+      "Bangladesh Under-19s",
+      "England Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65206.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329635,
+    "date": "1998-01-15",
+    "teams": [
+      "Denmark Under-19s",
+      "Sri Lanka Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65207.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329636,
+    "date": "1998-01-15",
+    "teams": [
+      "India Under-19s",
+      "Kenya Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65208.html",
+    "checked_utc": "2026-12-20",
+    "result": "India Under-19s won by 175 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329637,
+    "date": "1998-01-15",
+    "teams": [
+      "Ireland Under-19s",
+      "Pakistan Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65209.html",
+    "checked_utc": "2026-12-20",
+    "result": "Pakistan Under-19s won by 139 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329638,
+    "date": "1998-01-15",
+    "teams": [
+      "Namibia Under-19s",
+      "New Zealand Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65210.html",
+    "checked_utc": "2026-12-20",
+    "result": "New Zealand Under-19s won by 212 runs",
+    "status": "reported",
+    "winner": "New Zealand Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329639,
+    "date": "1998-01-15",
+    "teams": [
+      "South Africa Under-19s",
+      "Scotland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65211.html",
+    "checked_utc": "2026-12-20",
+    "result": "South Africa Under-19s won by 8 wickets",
+    "status": "reported",
+    "winner": "Scotland Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329640,
+    "date": "1998-01-15",
+    "teams": [
+      "West Indies Under-19s",
+      "Zimbabwe Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65212.html",
+    "checked_utc": "2026-12-20",
+    "result": "Zimbabwe Under-19s won by 5 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329641,
+    "date": "1998-01-19",
+    "teams": [
+      "Bangladesh Under-19s",
+      "Kenya Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65242.html",
+    "checked_utc": "2026-12-20",
+    "result": "Bangladesh Under-19s won by 3 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329642,
+    "date": "1998-01-19",
+    "teams": [
+      "Denmark Under-19s",
+      "West Indies Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65243.html",
+    "checked_utc": "2026-12-20",
+    "result": "West Indies Under-19s won by 200 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329643,
+    "date": "1998-01-19",
+    "teams": [
+      "England Under-19s",
+      "Pakistan Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65244.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329644,
+    "date": "1998-01-19",
+    "teams": [
+      "Ireland Under-19s",
+      "Papua New Guinea Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65245.html",
+    "checked_utc": "2026-12-20",
+    "result": "Ireland Under-19s won by 6 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329645,
+    "date": "1998-01-19",
+    "teams": [
+      "Namibia Under-19s",
+      "Scotland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65246.html",
+    "checked_utc": "2026-12-20",
+    "result": "Scotland Under-19s won by 156 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329646,
+    "date": "1998-01-20",
+    "teams": [
+      "Australia Under-19s",
+      "India Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65249.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329647,
+    "date": "1998-01-20",
+    "teams": [
+      "Bangladesh Under-19s",
+      "Papua New Guinea Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65250.html",
+    "checked_utc": "2026-12-20",
+    "result": "Bangladesh Under-19s won by 161 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329648,
+    "date": "1998-01-20",
+    "teams": [
+      "Denmark Under-19s",
+      "Scotland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65251.html",
+    "checked_utc": "2026-12-20",
+    "result": "Scotland Under-19s won by 82 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329649,
+    "date": "1998-01-20",
+    "teams": [
+      "Ireland Under-19s",
+      "Kenya Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65252.html",
+    "checked_utc": "2026-12-20",
+    "result": "Kenya Under-19s won by 4 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329650,
+    "date": "1998-01-20",
+    "teams": [
+      "Namibia Under-19s",
+      "West Indies Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65253.html",
+    "checked_utc": "2026-12-20",
+    "result": "West Indies Under-19s won by 8 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329651,
+    "date": "1998-01-21",
+    "teams": [
+      "South Africa Under-19s",
+      "Zimbabwe Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65255.html",
+    "checked_utc": "2026-12-20",
+    "result": "South Africa Under-19s won by 7 wickets",
+    "status": "reported",
+    "winner": "South Africa Under-19s",
+    "choice": "field"
+  },
+  {
+    "id": 329652,
+    "date": "1998-01-22",
+    "teams": [
+      "Bangladesh Under-19s",
+      "Ireland Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65261.html",
+    "checked_utc": "2026-12-20",
+    "result": "Bangladesh Under-19s won by 3 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329653,
+    "date": "1998-01-22",
+    "teams": [
+      "Denmark Under-19s",
+      "Namibia Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65262.html",
+    "checked_utc": "2026-12-20",
+    "result": "Denmark Under-19s won by 226 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329654,
+    "date": "1998-01-22",
+    "teams": [
+      "Kenya Under-19s",
+      "Papua New Guinea Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65263.html",
+    "checked_utc": "2026-12-20",
+    "result": "Kenya Under-19s won by 50 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329655,
+    "date": "1998-01-22",
+    "teams": [
+      "New Zealand Under-19s",
+      "Sri Lanka Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65264.html",
+    "checked_utc": "2026-12-20",
+    "result": "New Zealand Under-19s won by 41 runs",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329656,
+    "date": "1998-01-22",
+    "teams": [
+      "Scotland Under-19s",
+      "West Indies Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65265.html",
+    "checked_utc": "2026-12-20",
+    "result": "West Indies Under-19s won by 5 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329657,
+    "date": "1998-01-23",
+    "teams": [
+      "Australia Under-19s",
+      "Pakistan Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65279.html",
+    "checked_utc": "2026-12-20",
+    "result": "Australia Under-19s won by 27 runs",
+    "status": "reported",
+    "winner": "Australia Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329658,
+    "date": "1998-01-24",
+    "teams": [
+      "Bangladesh Under-19s",
+      "West Indies Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65283.html",
+    "checked_utc": "2026-12-20",
+    "result": "Bangladesh Under-19s won by 6 wickets",
+    "status": "reported",
+    "winner": "Bangladesh Under-19s",
+    "choice": "field"
+  },
+  {
+    "id": 329659,
+    "date": "1998-01-24",
+    "teams": [
+      "England Under-19s",
+      "India Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65284.html",
+    "checked_utc": "2026-12-20",
+    "result": null,
+    "status": "unavailable",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329660,
+    "date": "1998-01-25",
+    "teams": [
+      "South Africa Under-19s",
+      "New Zealand Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65286.html",
+    "checked_utc": "2026-12-20",
+    "result": "South Africa Under-19s won by 5 wickets",
+    "status": "reported",
+    "winner": "South Africa Under-19s",
+    "choice": "field"
+  },
+  {
+    "id": 329661,
+    "date": "1998-01-26",
+    "teams": [
+      "Sri Lanka Under-19s",
+      "Zimbabwe Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65290.html",
+    "checked_utc": "2026-12-20",
+    "result": "Sri Lanka Under-19s won by 4 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329662,
+    "date": "1998-01-27",
+    "teams": [
+      "Australia Under-19s",
+      "England Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65294.html",
+    "checked_utc": "2026-12-20",
+    "result": "England Under-19s won by 6 wickets",
+    "status": "reported",
+    "winner": "Australia Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329663,
+    "date": "1998-01-28",
+    "teams": [
+      "New Zealand Under-19s",
+      "Zimbabwe Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65298.html",
+    "checked_utc": "2026-12-20",
+    "result": "New Zealand Under-19s won by 10 wickets",
+    "status": "reported",
+    "winner": "New Zealand Under-19s",
+    "choice": "field"
+  },
+  {
+    "id": 329664,
+    "date": "1998-01-29",
+    "teams": [
+      "India Under-19s",
+      "Pakistan Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65300.html",
+    "checked_utc": "2026-12-20",
+    "result": "India Under-19s won by 5 wickets",
+    "status": "unknown",
+    "winner": null,
+    "choice": null
+  },
+  {
+    "id": 329665,
+    "date": "1998-01-30",
+    "teams": [
+      "South Africa Under-19s",
+      "Sri Lanka Under-19s"
+    ],
+    "url": "https://cricketarchive.com/Archive/Scorecards/65/65306.html",
+    "checked_utc": "2026-12-20",
+    "result": "Sri Lanka Under-19s won by 3 wickets",
+    "status": "reported",
+    "winner": "South Africa Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 329666,
+    "date": "1998-02-01",
+    "teams": [
+      "England Under-19s",
+      "New Zealand Under-19s"
+    ],
+    "url": "https://archive.nzc.nz/Scorecards/65/65313.html",
+    "checked_utc": "2026-12-20",
+    "result": "England Under-19s won by 7 wickets",
+    "status": "reported",
+    "winner": "New Zealand Under-19s",
+    "choice": "bat"
+  },
+  {
+    "id": 539601,
+    "date": "1827-06-04",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/440.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539711,
+    "date": "1829-06-01",
+    "teams": [
+      "Married",
+      "Single"
+    ],
+    "result": "Married won by 27 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/465.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 539712,
+    "date": "1829-06-22",
+    "teams": [
+      "Gentlemen",
+      "Players"
+    ],
+    "result": "Gentlemen won by 193 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/467.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540268,
+    "date": "1835-07-06",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "result": "Marylebone Cricket Club won by 42 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/538.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540425,
+    "date": "1836-07-11",
+    "teams": [
+      "South",
+      "North"
+    ],
+    "result": "North won by 6 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/556.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540764,
+    "date": "1840-07-06",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "result": "England won by 76 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/625.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540886,
+    "date": "1841-07-01",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Cambridge University"
+    ],
+    "result": "Marylebone Cricket Club won by 4 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/641.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 540961,
+    "date": "1842-06-20",
+    "teams": [
+      "Marylebone Cricket Club",
+      "North"
+    ],
+    "result": "Marylebone Cricket Club won by 43 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/662.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543581,
+    "date": "1849-06-21",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "result": "Cambridge University won by 3 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/853.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 543979,
+    "date": "1850-05-20",
+    "teams": [
+      "Middlesex",
+      "Surrey"
+    ],
+    "result": "Surrey won by 9 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/875.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 544017,
+    "date": "1850-06-27",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "result": "Marylebone Cricket Club won by 38 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/883.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546209,
+    "date": "1851-07-07",
+    "teams": [
+      "England",
+      "Kent"
+    ],
+    "result": "England won by 7 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/916.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546338,
+    "date": "1851-07-28",
+    "teams": [
+      "Over 30",
+      "Under 30"
+    ],
+    "result": "Over 30 won by 7 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/924.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546579,
+    "date": "1852-06-07",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey Club"
+    ],
+    "result": "Match drawn",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/941.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 546916,
+    "date": "1853-06-14",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "result": "Oxford University won by an innings and 19 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/972.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547270,
+    "date": "1854-06-12",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Surrey Club"
+    ],
+    "result": "Marylebone Cricket Club won by an innings and 47 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/0/997.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547410,
+    "date": "1854-07-03",
+    "teams": [
+      "Oxford University",
+      "Cambridge University"
+    ],
+    "result": "Oxford University won by an innings and 8 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1005.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547651,
+    "date": "1855-06-25",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Gentlemen of England"
+    ],
+    "result": "Marylebone Cricket Club won by 50 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1030.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 547654,
+    "date": "1855-07-05",
+    "teams": [
+      "Marylebone Cricket Club",
+      "Oxford University"
+    ],
+    "result": "Marylebone Cricket Club won by 5 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1032.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 550866,
+    "date": "1856-07-28",
+    "teams": [
+      "Marylebone Cricket Club",
+      "England"
+    ],
+    "result": "England won by 209 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1063.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 555406,
+    "date": "1857-07-23",
+    "teams": [
+      "Gentlemen of England",
+      "Gentlemen of Kent and Sussex"
+    ],
+    "result": "Gentlemen of England won by an innings and 206 runs",
+    "url": "https://cricketarchive.com/Archive/Scorecards/1/1091.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 108008,
+    "date": "2001-11-16",
+    "teams": [
+      "Northern Districts",
+      "Otago"
+    ],
+    "result": "Otago won by 8 wickets",
+    "url": "https://archive.nzc.nz/Scorecards/146/146966.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 423764,
+    "date": "2009-10-01",
+    "teams": [
+      "South Australia",
+      "Otago"
+    ],
+    "result": "South Australia won by 4 wickets",
+    "url": "https://archive.nzc.nz/Scorecards/256/256814.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 379358,
+    "date": "2008-11-24",
+    "teams": [
+      "New South Wales Under-19s",
+      "Queensland Under-19s"
+    ],
+    "result": "Queensland Under-19s won by 23 runs",
+    "url": "https://www.cricketarchive.com/Queensland/Scorecards/202/202737.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 285587,
+    "date": "2007-08-16",
+    "teams": [
+      "Derbyshire",
+      "PCA Masters XI"
+    ],
+    "result": "PCA Masters XI won by 3 wickets",
+    "url": "https://cricketarchive.com/Archive/Scorecards/116/116576.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  },
+  {
+    "id": 322543,
+    "date": "2007-11-24",
+    "teams": [
+      "Chennai Superstars",
+      "Hyderabad Heroes"
+    ],
+    "result": "Chennai Superstars won by 1 run",
+    "url": "https://cricketarchive.com/Archive/Scorecards/132/132919.html",
+    "status": "unknown",
+    "checked_utc": "2026-12-20"
+  }
+]

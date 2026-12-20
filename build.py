@@ -44,7 +44,10 @@ def adjudicate(row, card):
         raise ValueError(f"{key}: fixture mismatch")
     if any(row[k] != card[k] for k in fields):
         raise ValueError(f"{key}: fixture mismatch")
-    if row["result"].casefold() != card["result"].split(" (")[0].casefold():
+    if (
+        row["result"].split(" (with ")[0].casefold()
+        != card["result"].split(" (")[0].casefold()
+    ):
         raise ValueError(f"{key}: result mismatch")
     sides = {row[f"team{i}"]: row[f"team{i}_id"] for i in (1, 2)}
     if card["toss"] not in sides or card["first"] not in sides:
@@ -52,6 +55,8 @@ def adjudicate(row, card):
     decision = "bat" if card["toss"] == card["first"] else "field"
     if decision != card["choice"] or not card["url"].startswith("https://"):
         raise ValueError(f"{key}: inconsistent evidence")
+    if "hold" in card:
+        return "hold", card["hold"]
     winner = sides[card["toss"]]
     if row["original_winner"]:
         choice = {"bat": "1", "field": "2"}[decision]
@@ -63,7 +68,7 @@ def adjudicate(row, card):
         return "control", "both original fields agree"
     if history["later"] not in ("NA", winner):
         raise ValueError(f"{key}: later winner disagrees")
-    if "ss" in card:
+    if row["original_choice"] in ("1", "2"):
         # This is only a consistency check on the old parser's default.
         # The card itself must explicitly report the winner and decision.
         first = row["team2" if row["original_choice"] == "1" else "team1"]
@@ -75,6 +80,12 @@ def adjudicate(row, card):
 
 
 def build():
+    checks = {}
+    path = Path("sources/cross_checks.json")
+    for check in json.loads(path.read_text()):
+        if check["id"] in checks:
+            raise ValueError("Duplicate cross-check")
+        checks[check["id"]] = check
     cards = {}
     for name in ("sheffield_shield", "other"):
         for card in json.loads(Path(f"sources/{name}.json").read_text()):
@@ -93,6 +104,24 @@ def build():
         status, reason = adjudicate(row, card)
         publish = status in {"restore", "control"}
         source = card or row["youth"]
+        check = checks.pop(key, None)
+        if check:
+            teams = [row["team1"], row["team2"]]
+            if key in (540764, 543979):
+                teams = [name.removesuffix(" XI") for name in teams]
+            if (
+                check["date"] != row["date_raw"]
+                or check["teams"] != teams
+                or check["status"] not in ("unknown", "unavailable")
+                or check.get("winner")
+                or check.get("choice")
+                or not check["url"].startswith("https://")
+                or (
+                    check["status"] == "unknown"
+                    and check["result"] != row["result"].split(" (")[0]
+                )
+            ):
+                raise ValueError(f"{key}: inconsistent cross-check")
         records.append(
             {
                 "id": key,
@@ -110,9 +139,13 @@ def build():
                     else row["history_source"]
                 ),
                 "evidence": source,
+                **({"cross_check": check} if check else {}),
                 "original": row,
             }
         )
+    # The tournament also includes 17 already observed fixtures.
+    if len(checks) != 17 or not set(checks) <= set(range(329617, 329667)):
+        raise ValueError("Unexpected unmatched cross-check")
     if cards:
         raise ValueError("Unmatched evidence")
     return records

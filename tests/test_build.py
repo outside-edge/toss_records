@@ -18,7 +18,7 @@ class TestRecords(unittest.TestCase):
         self.assertEqual(len(self.by_id), 1334)
         self.assertEqual(
             Counter(r["status"] for r in self.rows),
-            dict(control=62, restore=80, hold=24, missing=1168),
+            dict(control=62, restore=96, hold=28, missing=1148),
         )
         for row in self.rows:
             self.assertTrue(row["source"].startswith("https://"))
@@ -26,6 +26,19 @@ class TestRecords(unittest.TestCase):
             if row["status"] in {"hold", "missing"}:
                 self.assertIsNone(row["winner"])
                 self.assertIsNone(row["choice"])
+
+    def test_archive_checks(self):
+        self.assertEqual(self.by_id[67087]["winner"], "England Women")
+        self.assertEqual(self.by_id[313854]["choice"], "field")
+        self.assertEqual(self.by_id[406781]["choice"], "bat")
+        self.assertEqual(self.by_id[406869]["status"], "hold")
+        self.assertEqual(self.by_id[67156]["status"], "hold")
+        youth = [r for r in self.rows if 329617 <= r["id"] <= 329666]
+        self.assertEqual(
+            Counter(r["cross_check"]["status"] for r in youth),
+            dict(unknown=30, unavailable=3),
+        )
+        self.assertFalse(any(r["winner"] for r in youth))
 
     def test_shield(self):
         cards = [

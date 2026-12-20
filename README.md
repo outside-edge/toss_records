@@ -1,6 +1,6 @@
 # Cricket toss records
 
-[Browse the 80 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
+[Browse the 96 recovered tosses](receipts.md) or inspect the [complete evidence ledger](data/records.jsonl).
 Each line is one JSON object keyed by the ESPN scorecard number. The data
 cover the original 1,272 missing tosses in Fairly Random plus 62 comparison
 matches whose tosses were already recorded.
@@ -36,14 +36,37 @@ our review, not the date a search engine crawled a page.
 - In 62 controls both the toss winner and decision agreed. The 78 newly
   supported Shield matches span 1977–86 and include 58 involving Queensland.
   These are targeted cases, not a representative validation sample.
-- [Other evidence](sources/other.json) includes a PCB scorecard corroborated
-  by a later ESPN export. CricketArchive wt52 names West Indies Women
-  as choosing to bat in Bangalore on October 31, 1976. The older ESPN
-  card says the toss is unknown. Both links are in the receipt.
-  We hold one 1970 lead without an explicit choice
-  and 23 youth claims consistent with an automatic batting-first default.
-  The remaining 1,168 lack a usable candidate. Missing evidence here does
-  not establish that there was no toss.
+- [Other evidence](sources/other.json) supports 18 restorations. Two are
+  women's Tests, 12 are women's ODIs, three are first-class matches and
+  one is a World Twenty20 warm-up. The two 1990 Ireland cards list the
+  sides in reverse order. Both orders are in the receipts. We compare
+  the victory margin without requiring identical balls-remaining text.
+- We hold 28 leads. The 1970 report lacks an explicit choice. The 23
+  youth reports and two 2009 warm-ups name the first batting side as the
+  toss winner on PCB cards. We require corroboration given the suspected
+  default. NZC confirms the Netherlands game (406781), but marks 406869
+  unknown. PCB 21770 reports a choice to field, which the batting-first
+  default cannot produce. The two 1998 Denmark reports are secondary
+  summaries without a verified toss on the linked cards. Another 1,148
+  original omissions still have no usable candidate.
+
+## Search coverage
+
+[Source checks](sources/cross_checks.json) distinguish an explicit unknown
+from an inaccessible source. The [1998 youth tournament index](https://archive.nzc.nz/Events/MTN_Under-19s_World_Cup_1997-98.html)
+links to NZC and CricketArchive. All 30 readable cards among the 33
+missing matches say the toss was unknown. Of 17 already recorded, 13
+readable cards agree on winner and choice. Seven cards were unavailable.
+Run `python3 check_youth.py ../fairly_random` against the pinned snapshot.
+The 17 comparison games are in this audit file only.
+
+We located 162 leads in the [Lord's fixture index](https://cricketarchive.com/Archive/Grounds/11/596_f.html)
+by date for 1824–1900. All 21 readable toss fields were unknown. The
+index calls Kent XI and Middlesex XI simply Kent and Middlesex in two
+matches. Five additional modern cards also explicitly lack a winner.
+These checks are attached to the corresponding records. The final
+county, Shield, youth and European fixture searches added no further
+verified assignments. Access and indexing limit the search.
 
 ## Rebuild
 
