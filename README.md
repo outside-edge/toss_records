@@ -59,3 +59,12 @@ To reproduce [the starting frame](sources/frame.jsonl), run
 available. It reads a fixed pre-recovery commit and uses URL stems to
 avoid a duplicated numeric ID. Historical dates are retained verbatim as
 `date_raw`. The paper handles date corrections separately.
+
+## Outstanding Shield searches
+
+[Unverified scorecard links](sources/shield_leads.json) pair 85 missing
+fixtures with public index entries. The index date for 357355 is November
+6, 1981, one day earlier than ESPN. The other 84 dates and all team pairs
+agree. The scorecards were inaccessible during this review. These links
+supply no assignments and the build does not read them. Check each linked
+card for the fixture, explicit toss and decision before adding evidence.
