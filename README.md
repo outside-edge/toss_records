@@ -91,3 +91,37 @@ fixtures with public index entries. The index date for 357355 is November
 agree. The scorecards were inaccessible during this review. These links
 supply no assignments and the build does not read them. Check each linked
 card for the fixture, explicit toss and decision before adding evidence.
+
+## Prepare Fairly Random inputs
+
+Run these optional tools from this directory with Python 3.11 or later,
+R and jsonlite. Keep the paper in `../fairly_random`. The evidence refresh
+also reads that checkout's Git history, `../toss_up` and `../get_cricket_data`.
+Use an existing output directory. These commands replace files there.
+For a comparison run, point `out` at an empty directory first.
+
+```sh
+out=../fairly_random/data/raw
+Rscript --vanilla import_tosses.R "$out"
+Rscript --vanilla source_evidence.R "$out"
+python3 county_tosses.py /path/to/cch_json.zip "$out"
+```
+
+The first command converts [the ledger](data/records.jsonl) to
+`toss_records.rds`, including each receipt. The second creates
+`date_evidence.csv` and `toss_evidence.csv`. The third extracts
+`county_tosses.csv` from [Cricsheet](https://cricsheet.org/downloads/cch_json.zip),
+including the uncontested flag. The paper keeps those files frozen.
+Its normal build requires no sibling checkout.
+
+## Compare scorecards
+
+These read-only checks run separately from the refresh and from `make check`.
+
+- `make sources` compares scorecard exports in the sibling checkouts above,
+  `../side_order` and the raw Cricsheet files in `../player_value` or `../war`.
+- `make benchmark ODIS=/path/to/odis_json.zip` compares the two ESPN exports
+  against [Cricsheet ODIs](https://cricsheet.org/downloads/odis_json.zip).
+- After `make -C ../fairly_random analysis`, run
+  `python3 validate_cricsheet.py /path/to/all_json.zip` to check the
+  retained games and original omissions against [all matches](https://cricsheet.org/downloads/all_json.zip).
